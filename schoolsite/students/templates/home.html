@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>School Home</title>
+</head>
+<body>
+
+<h2>Student List</h2>
+
+<ul>
+    {% for student in students %}
+        <li>
+            {{ student }} 
+            <a href="{% url 'view_result' student %}">View Result</a>
+        </li>
+    {% endfor %}
+</ul>
+
+</body>
+</html>
